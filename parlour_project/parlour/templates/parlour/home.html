@@ -1,0 +1,18 @@
+{% extends 'parlour/base.html' %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<h1>Our Services</h1>
+<div class="card-grid">
+    {% for service in services %}
+        <div class="card">
+            <h3>{{ service.name }}</h3>
+            <p>{{ service.description }}</p>
+            <p><strong>Price:</strong> Rs. {{ service.price }}</p>
+            <p><strong>Duration:</strong> {{ service.duration_minutes }} mins</p>
+        </div>
+    {% empty %}
+        <p>No services added yet. Please add some from the admin panel.</p>
+    {% endfor %}
+</div>
+{% endblock %}

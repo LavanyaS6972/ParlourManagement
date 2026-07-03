@@ -1,0 +1,22 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background: #fdf6f0;
+color: #333;
+}
+.navbar {
+background: #a83279;
+padding: 15px 30px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.navbar .brand { color: #fff; font-size: 20px; font-weight: bold; text-decoration: none; }
+.nav-links a { color: #fff; margin-left: 20px; text-decoration: none; }
+.container { max-width: 900px; margin: 30px auto; padding: 0 20px; }
+.card-grid { display: flex; flex-wrap: wrap; gap: 20px; }
+.card { background: #fff; padding: 20px; border-radius: 10px; width: 220px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+.btn { background: #a83279; color: #fff; padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer; }
+.table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+.table th, .table td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+.alert { background: #d4edda; padding: 10px; border-radius: 6px; margin-bottom: 15px; }

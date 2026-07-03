@@ -1,0 +1,25 @@
+{% extends 'parlour/base.html' %}
+{% block title %}Appointments{% endblock %}
+
+{% block content %}
+<h1>All Appointments</h1>
+<table class="table">
+    <tr>
+        <th>Customer</th><th>Service</th><th>Staff</th>
+        <th>Date</th><th>Time</th><th>Status</th><th>Action</th>
+    </tr>
+    {% for appt in appointments %}
+    <tr>
+        <td>{{ appt.customer.name }}</td>
+        <td>{{ appt.service.name }}</td>
+        <td>{{ appt.staff.name|default:"Not assigned" }}</td>
+        <td>{{ appt.date }}</td>
+        <td>{{ appt.time }}</td>
+        <td>{{ appt.status }}</td>
+        <td>
+            <a href="{% url 'cancel_appointment' appt.pk %}">Cancel</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
